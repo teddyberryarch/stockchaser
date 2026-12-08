@@ -4,19 +4,19 @@
     "label": "하이닉스",
     "ccy": "KRW",
     "taxable": false,
-    "spot_p": 1243000.0,
-    "lev_p": 3880.0,
+    "spot_p": 1248000.0,
+    "lev_p": 3910.0,
     "cyc_high": 2407000.0,
-    "dd": -48.35895305359369,
+    "dd": -48.151225592023266,
     "krw": 1.0,
     "tier": 3,
     "target": 60,
     "maxed": true,
     "event": null,
-    "lev_pct": 18.029044674906206,
+    "lev_pct": 18.083608845192966,
     "action": {
       "dir": "up",
-      "amt": 8273768.0,
+      "amt": 8301776.0,
       "sell": "SK하이닉스",
       "buy": "TIGER 하이닉스 레버"
     },
@@ -24,11 +24,11 @@
     "reset_pct": 30,
     "spot_shares": 13,
     "lev_shares": 916,
-    "spot_p_krw": 1243000.0,
+    "spot_p_krw": 1248000.0,
     "cyc_high_krw": 2407000.0,
     "reset_price_krw": 3129100.0,
-    "pool_krw": 19713080.0,
-    "amt_krw": 8273768.0
+    "pool_krw": 19805560.0,
+    "amt_krw": 8301776.0
   },
   "sandisk": {
     "label": "샌디스크",
@@ -55,7 +55,7 @@
     "pool_krw": 2091488.2092516264,
     "amt_krw": 0
   },
-  "_ts": 1796699437,
+  "_ts": 1796699731,
   "_tier_name": {
     "0": "정상",
     "1": "폭락 1단계",
